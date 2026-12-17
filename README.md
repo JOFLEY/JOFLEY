@@ -103,9 +103,9 @@ App personal de gastos, ingresos y balance mensual, para el celular y la web. ·
 ### 🛠️ En qué estoy trabajando / What I'm up to
 
 <!--ACTIVIDAD:inicio-->
+- 🪺 Nido **v0.3.54** publicado · [17 dic 2026](https://github.com/JOFLEY/nido-releases/releases/tag/v0.3.54)
 - 🪺 Nido **v0.3.53** publicado · [17 dic 2026](https://github.com/JOFLEY/nido-releases/releases/tag/v0.3.53)
 - 🪺 Nido **v0.3.52** publicado · [17 dic 2026](https://github.com/JOFLEY/nido-releases/releases/tag/v0.3.52)
-- 🪺 Nido **v0.3.51** publicado · [11 dic 2026](https://github.com/JOFLEY/nido-releases/releases/tag/v0.3.51)
 <!--ACTIVIDAD:fin-->
 
 <sub>Se actualiza solo cada 6 horas. · Updates itself every 6 hours.</sub>
