@@ -106,6 +106,7 @@ App personal de gastos, ingresos y balance mensual, para el celular y la web. ·
 - 🪺 Nido **v0.3.57** publicado · [20 dic 2026](https://github.com/JOFLEY/nido-releases/releases/tag/v0.3.57)
 - 🪺 Nido **v0.3.56** publicado · [20 dic 2026](https://github.com/JOFLEY/nido-releases/releases/tag/v0.3.56)
 - 🪺 Nido **v0.3.55** publicado · [19 dic 2026](https://github.com/JOFLEY/nido-releases/releases/tag/v0.3.55)
+- 🔨 Cambios en [winget-pkgs](https://github.com/JOFLEY/winget-pkgs) · 19 dic 2026
 <!--ACTIVIDAD:fin-->
 
 <sub>Se actualiza solo cada 6 horas. · Updates itself every 6 hours.</sub>
